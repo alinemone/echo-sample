@@ -6,7 +6,7 @@ import (
 	"log/slog"
 	"time"
 
-	auth "github.com/basalam/backbone-auth-go"
+	auth "github.com/backbone-go/auth"
 	"github.com/labstack/echo/v4"
 )
 

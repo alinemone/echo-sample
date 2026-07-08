@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/basalam/backbone-httpclient-go"
+	"github.com/backbone-go/httpclient"
 	"github.com/go-resty/resty/v2"
 )
 

@@ -10,7 +10,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	worker "github.com/basalam/backbone-worker-go"
+	worker "github.com/backbone-go/worker"
 	"github.com/basalam/go-service-template/internal/setup"
 	"github.com/basalam/go-service-template/internal/workers"
 	"golang.org/x/sync/errgroup"

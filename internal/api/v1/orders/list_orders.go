@@ -3,7 +3,7 @@ package orders
 import (
 	"net/http"
 
-	auth "github.com/basalam/backbone-auth-go"
+	auth "github.com/backbone-go/auth"
 	"github.com/basalam/go-service-template/internal/services"
 	"github.com/labstack/echo/v4"
 )

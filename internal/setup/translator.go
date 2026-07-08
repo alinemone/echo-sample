@@ -1,7 +1,7 @@
 package setup
 
 import (
-	errs "github.com/basalam/backbone-errors-go"
+	errs "github.com/backbone-go/errors"
 )
 
 // Translator loads the Persian phrases used in client-facing error messages

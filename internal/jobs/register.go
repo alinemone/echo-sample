@@ -3,7 +3,7 @@ package jobs
 import (
 	"time"
 
-	scheduler "github.com/basalam/backbone-scheduler-go"
+	scheduler "github.com/backbone-go/scheduler"
 	"github.com/basalam/go-service-template/internal/setup"
 )
 

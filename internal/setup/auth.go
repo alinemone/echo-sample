@@ -5,8 +5,8 @@ import (
 	"errors"
 	"time"
 
-	"github.com/basalam/backbone-auth-go"
-	"github.com/basalam/backbone-redis-cache-go"
+	"github.com/backbone-go/auth"
+	"github.com/backbone-go/redis-cache"
 	"github.com/redis/go-redis/v9"
 )
 

@@ -6,7 +6,7 @@ import (
 	"net"
 	"strconv"
 
-	"github.com/basalam/backbone-redis-cache-go"
+	"github.com/backbone-go/redis-cache"
 	"github.com/redis/go-redis/v9"
 )
 

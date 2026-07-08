@@ -6,9 +6,9 @@ import (
 	"strconv"
 	"time"
 
-	errs "github.com/basalam/backbone-errors-go"
-	kafka "github.com/basalam/backbone-kafka-go"
-	"github.com/basalam/backbone-orm-go"
+	errs "github.com/backbone-go/errors"
+	kafka "github.com/backbone-go/kafka"
+	"github.com/backbone-go/orm"
 	"github.com/basalam/go-service-template/internal/database/models"
 	"github.com/basalam/go-service-template/internal/database/repositories"
 )

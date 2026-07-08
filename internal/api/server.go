@@ -3,8 +3,8 @@
 package api
 
 import (
-	auth "github.com/basalam/backbone-auth-go"
-	errs "github.com/basalam/backbone-errors-go"
+	auth "github.com/backbone-go/auth"
+	errs "github.com/backbone-go/errors"
 	"github.com/basalam/go-service-template/internal/api/controllers"
 	"github.com/basalam/go-service-template/internal/api/middlewares"
 	v1 "github.com/basalam/go-service-template/internal/api/v1"

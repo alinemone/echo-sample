@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"strconv"
 
-	auth "github.com/basalam/backbone-auth-go"
-	errs "github.com/basalam/backbone-errors-go"
+	auth "github.com/backbone-go/auth"
+	errs "github.com/backbone-go/errors"
 	"github.com/basalam/go-service-template/internal/services"
 	"github.com/labstack/echo/v4"
 )

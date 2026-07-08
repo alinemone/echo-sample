@@ -4,7 +4,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/basalam/backbone-config-go"
+	"github.com/backbone-go/config"
 )
 
 // Settings is the single typed configuration of the service — the Go

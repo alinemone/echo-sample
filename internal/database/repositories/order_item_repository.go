@@ -1,7 +1,7 @@
 package repositories
 
 import (
-	"github.com/basalam/backbone-orm-go"
+	"github.com/backbone-go/orm"
 	"github.com/basalam/go-service-template/internal/database/models"
 )
 

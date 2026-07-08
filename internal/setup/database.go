@@ -3,7 +3,7 @@ package setup
 import (
 	"context"
 
-	"github.com/basalam/backbone-orm-go"
+	"github.com/backbone-go/orm"
 )
 
 // Databases registers every named connection of the service. The primary

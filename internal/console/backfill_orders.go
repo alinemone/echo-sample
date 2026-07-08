@@ -5,7 +5,7 @@ package console
 import (
 	"fmt"
 
-	orm "github.com/basalam/backbone-orm-go"
+	orm "github.com/backbone-go/orm"
 	"github.com/basalam/go-service-template/internal/setup"
 	"github.com/spf13/cobra"
 )

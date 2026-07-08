@@ -3,7 +3,7 @@ package workers
 import (
 	"time"
 
-	worker "github.com/basalam/backbone-worker-go"
+	worker "github.com/backbone-go/worker"
 	"github.com/basalam/go-service-template/internal/setup"
 )
 

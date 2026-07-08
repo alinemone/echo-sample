@@ -1,7 +1,7 @@
 package setup
 
 import (
-	"github.com/basalam/backbone-kafka-go"
+	"github.com/backbone-go/kafka"
 )
 
 // KafkaProducer builds the service's producer. franz-go dials lazily, so

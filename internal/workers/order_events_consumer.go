@@ -5,7 +5,7 @@ package workers
 import (
 	"context"
 
-	kafka "github.com/basalam/backbone-kafka-go"
+	kafka "github.com/backbone-go/kafka"
 	"github.com/basalam/go-service-template/internal/services"
 	"github.com/basalam/go-service-template/internal/setup"
 )
